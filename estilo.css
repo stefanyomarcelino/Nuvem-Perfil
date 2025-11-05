@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: rgb(222, 237, 255);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+form{
+    background-color: rgb(255, 255, 255);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+}
+
+h2{
+    text-align: center;
+    margin-bottom: 20px;
+    color: rgb(135, 197, 255);
+}
+
+label{
+    display: block;
+    margin-bottom: 5px;
+    color: rgb(135, 187, 255);
+}
+
+input[type="text"],
+input[type="password"]{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid rgb(145, 202, 255);
+    border-radius: 5px;
+}
+
+.botoes{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    padding: 20px;
+    text-align: center;
+    width: 600px;
+    height: auto;
+    display: block;
+}
+
+.img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+button{
+    width: 30%;
+    padding: 10px;
+    background-color: rgb(205, 225, 253);
+    color: rgb(87, 146, 255);
+    border: none;
+    border-radius: 5px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgb(160, 198, 255);
+}
+
+#mensagem{
+    margin-top: 15px;
+    text-align: center;
+}
+
+.sucesso{
+    color: rgb(0, 0, 0);
+}
+
+.erro{
+    color: black;
+}
